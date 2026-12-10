@@ -1,5 +1,1 @@
-node_modules/
-.netlify/
-.env*
-install.log
-.test-build/
+.DS_Store
