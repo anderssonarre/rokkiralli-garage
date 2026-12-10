@@ -1,0 +1,580 @@
+<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#21130c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default"><title>myrokkiralli · Ditt privata garage</title>
+<meta name="description" content="Ditt privata Rokkiralli-garage. Bilar, setup, reservdelar och mätningar.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="same-origin">
+<meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'">
+<style>
+:root{--bg:#eef1f3;--paper:#fff;--ink:#171a1e;--muted:#69747d;--line:#d8dde2;--orange:#f58220;--od:#d85f00;--dark:#22272c;--good:#2f8a57;--mid:#ad7418;--bad:#b84242;--r:15px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{min-height:100vh;background:linear-gradient(#ffffffd8,#ffffffd8),repeating-linear-gradient(0deg,transparent 0 31px,#1118270a 31px 32px),repeating-linear-gradient(90deg,transparent 0 31px,#1118270a 31px 32px)}header{height:76px;position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:22px;padding:0 26px;background:#f8f9faef;border-bottom:1px solid var(--line);backdrop-filter:blur(15px)}.brand{border:0;background:none;padding:0}.brand img{height:52px;display:block}.nav{display:flex;gap:5px;flex:1;justify-content:center}.nav button{border:0;background:none;color:var(--muted);font-weight:800;padding:10px 12px;border-radius:10px}.nav button.active,.nav button:hover{background:#fff;color:var(--od)}.save,.primary{border:0;background:var(--orange);color:white;font-weight:900;padding:11px 15px;border-radius:11px;box-shadow:0 8px 22px #f5822030}.main{max-width:1460px;margin:auto;padding:26px 26px 80px}.page{display:none}.page.active{display:block;animation:fade .25s ease}@keyframes fade{from{opacity:.6;transform:translateY(5px)}to{opacity:1;transform:none}}.hero{position:relative;min-height:365px;border-radius:22px;overflow:hidden;margin-bottom:18px;box-shadow:0 18px 45px #12182020;background:#222}.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#121518e8 0%,#121518a8 48%,#12151822 100%)}.hero-copy{position:relative;z-index:2;color:#fff;padding:52px 54px;max-width:750px}.kicker{font-size:10px;letter-spacing:.18em;font-weight:900;color:#ffc18d}.hero h1,.head h1{letter-spacing:-.045em;margin:7px 0 12px}.hero h1{font-size:clamp(44px,6vw,78px);line-height:.92}.hero p{font-size:17px;line-height:1.5;color:#e5e9ed}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}.ghost{border:1px solid #ffffff77;background:#ffffff12;color:#fff;font-weight:800;padding:10px 14px;border-radius:10px}.metrics{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:18px}.metric{background:#ffffffdf;border:1px solid var(--line);border-radius:13px;padding:16px;min-height:101px;position:relative}.metric span{font-size:10px;font-weight:900;text-transform:uppercase;color:var(--muted)}.metric b{display:block;font:900 27px/1.1 "Courier New",monospace;margin-top:11px}.metric em{position:absolute;right:11px;bottom:10px;font-style:normal;font-size:10px;font-weight:900;text-transform:uppercase}.good{color:var(--good)!important}.mid{color:var(--mid)!important}.bad{color:var(--bad)!important}.grid2{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.panel{background:#ffffffeb;border:1px solid var(--line);border-radius:var(--r);padding:21px;box-shadow:0 10px 30px #1118270b}.panel h2{margin:0 0 13px}.photo-panel{position:relative;overflow:hidden;padding:0;min-height:330px}.photo-panel>img{width:100%;height:330px;object-fit:cover}.photo-panel .shade{position:absolute;left:0;right:0;bottom:0;padding:35px 22px 20px;color:#fff;background:linear-gradient(transparent,#000d)}.photo-panel h2{font-size:28px;margin:3px 0}.best{display:flex;gap:12px;align-items:center;border-left:5px solid var(--good);background:#f1faf5;border-radius:11px;padding:14px;margin-bottom:14px}.best .icon{font-size:29px}.best small{display:block;color:var(--muted);font-size:10px;font-weight:900}.best b{display:block;margin:3px 0}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.quick>div{background:#fff;border-top:3px solid var(--orange);padding:15px;border-radius:0 0 11px 11px}.quick b{font:900 26px "Courier New",monospace}.head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:19px}.head h1{font-size:46px}.head p{margin:0;color:var(--muted)}.tabs{display:flex;gap:8px;overflow:auto;margin-bottom:15px;padding-bottom:5px}.tabs button{min-width:180px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:11px;padding:10px 12px}.tabs button.active{border-color:var(--orange);box-shadow:inset 4px 0 var(--orange)}.tabs small{display:block;color:var(--muted);margin-top:3px}.forms{display:grid;grid-template-columns:1.08fr .92fr;gap:17px}.title-row{display:flex;align-items:center;justify-content:space-between;gap:12px}.title-row button{border:0;width:34px;height:34px;border-radius:9px;background:var(--dark);color:#fff;font-size:20px}.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.field{display:flex;flex-direction:column;gap:5px}.field span{font-size:10px;font-weight:900;text-transform:uppercase;color:var(--muted);letter-spacing:.05em}input,select,textarea{width:100%;border:1px solid var(--line);background:#fff;border-radius:9px;padding:10px;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--orange);box-shadow:0 0 0 3px #f5822018}textarea{min-height:92px;resize:vertical}.ratio{margin-top:14px;padding:13px;border-left:5px solid currentColor;background:#eff3f5;border-radius:9px}.ratio span{display:block;color:var(--muted);font-size:10px;font-weight:900;text-transform:uppercase}.ratio b{font:900 25px "Courier New",monospace;display:block}.ratio em{font-size:11px;font-weight:900;font-style:normal}.todo{display:grid;grid-template-columns:34px 1fr 34px;align-items:center;border-bottom:1px solid var(--line)}.todo button,.cost button,.del{border:0;background:transparent;color:#8a949c}.todo input{border:0;background:transparent}.todo input.done{text-decoration:line-through;color:#8d969e}.cost{display:grid;grid-template-columns:1fr 110px 34px;gap:7px;margin-bottom:6px}.total{display:flex;justify-content:space-between;border-top:2px solid var(--dark);padding-top:12px;margin-top:12px}.total b{font:900 22px "Courier New",monospace}.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}.photo{position:relative;aspect-ratio:4/3;border:1px dashed #9aa6af;border-radius:10px;overflow:hidden;display:grid;place-items:center;color:var(--muted);cursor:pointer}.photo img{width:100%;height:100%;object-fit:cover}.photo input{display:none}.photo .hint{position:absolute;left:8px;right:8px;bottom:8px;text-align:center;background:#000a;color:#fff;border-radius:7px;padding:6px;font-size:10px}.setup-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.setup{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px;margin-bottom:9px}.setup.winner{border-color:#85c09c;box-shadow:inset 4px 0 var(--good)}.setup-top{display:flex;justify-content:space-between;gap:15px}.setup h3{margin:3px 0}.setup strong{font:900 24px "Courier New",monospace}.setup p{font-size:13px;color:var(--muted)}.search{display:flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:11px;padding:5px 12px;margin-bottom:13px}.search input{border:0;box-shadow:none!important}.parts{border:1px solid var(--line);border-radius:13px;overflow:auto;background:#fff}.partrow{min-width:980px;display:grid;grid-template-columns:1.35fr .7fr 1fr 1fr 1fr 1.3fr .7fr 40px;gap:7px;align-items:center;padding:8px 9px;border-bottom:1px solid var(--line)}.partrow.headrow{background:#e2e7ea;font-size:10px;font-weight:900;text-transform:uppercase;color:var(--muted)}.partrow input{border:0;background:transparent;padding:6px}.calcHero{background:var(--dark);color:#fff;border-radius:15px;padding:27px 30px;display:flex;align-items:center;justify-content:space-between;gap:28px;margin-bottom:16px}.calcHero strong{display:block;font:900 58px "Courier New",monospace;margin:4px 0}.calcHero strong span{font-size:16px;color:#c8d0d7}.calcHero p{max-width:460px;color:#d5dce2;line-height:1.5}.result{display:flex;justify-content:space-between;align-items:end;border-top:1px solid var(--line);padding-top:11px;margin-top:11px}.result span{font-size:10px;font-weight:900;text-transform:uppercase;color:var(--muted)}.result b{font:900 20px "Courier New",monospace}.triple{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.tools button{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 11px;font-weight:800}.note{font-size:12px;color:var(--muted);margin-top:25px}@media(max-width:1000px){.nav button{font-size:0}.metrics{grid-template-columns:repeat(3,1fr)}.grid2,.forms,.setup-layout{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}}@media(max-width:680px){header{height:66px;padding:0 12px}.brand img{height:43px}.nav{display:none}.save{margin-left:auto}.main{padding:14px 11px 70px}.hero{min-height:430px}.hero-copy{padding:34px 22px}.hero h1{font-size:48px}.metrics{grid-template-columns:1fr 1fr}.metric:last-child{grid-column:1/-1}.fields{grid-template-columns:1fr 1fr}.photos,.grid3{grid-template-columns:1fr}.calcHero{align-items:flex-start;flex-direction:column}.head{align-items:flex-start;flex-direction:column}.head h1{font-size:38px}}
+
+/* v4: garage folders, drivers, gallery and car comparison */
+.folder-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.folder-tabs button{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:9px 13px;font-weight:800}
+.folder-tabs button.active{background:var(--dark);border-color:var(--dark);color:#fff}
+.folder-tabs button span{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-left:6px;padding:0 6px;background:#eef1f3;border-radius:99px;color:var(--ink);font-size:10px}
+.folder-tabs button.active span{background:#ffffff22;color:#fff}
+.car-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:17px}
+.car-card{position:relative;overflow:hidden;border:1px solid var(--line);background:#fff;border-radius:14px;padding:0;text-align:left;min-height:235px;box-shadow:0 9px 26px #1118270b;transition:.18s}
+.car-card:hover{transform:translateY(-2px);box-shadow:0 13px 30px #11182715}
+.car-card.active{border-color:var(--orange);box-shadow:0 0 0 2px #f5822035}
+.car-card img{width:100%;height:145px;object-fit:cover;display:block;background:#dfe4e8}
+.car-card .card-body{padding:12px}
+.car-card .number{position:absolute;left:10px;top:10px;background:#111d;color:#fff;border:1px solid #ffffff55;border-radius:8px;padding:5px 8px;font:900 14px "Courier New",monospace}
+.car-card h3{margin:0 0 3px;font-size:17px;color:var(--ink)}
+.car-card p{margin:0;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.car-card .mini-stats{display:flex;gap:10px;margin-top:9px;color:var(--ink);font:700 11px "Courier New",monospace}
+.folder-chip{display:inline-block;margin-top:8px;background:#f1f3f5;border-radius:999px;padding:4px 7px;color:var(--muted);font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.05em}
+.driver-note{font-size:11px;color:var(--muted);margin-top:4px}
+.race-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.race-gallery figure{margin:0;border-radius:11px;overflow:hidden;background:#e4e8eb;min-height:170px}
+.race-gallery img{width:100%;height:100%;min-height:170px;max-height:245px;object-fit:cover;display:block;transition:.2s}
+.race-gallery img:hover{transform:scale(1.025)}
+.compare-pickers{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:end;margin-bottom:16px}
+.compare-pickers .versus{height:43px;display:grid;place-items:center;font:900 16px "Courier New",monospace;color:var(--orange)}
+.compare-cars{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.compare-car{display:grid;grid-template-columns:150px 1fr;gap:15px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.compare-car img{width:150px;height:115px;object-fit:cover;border-radius:10px}
+.compare-car h2{margin:2px 0 5px}
+.compare-car p{margin:4px 0;color:var(--muted);font-size:13px}
+.compare-table{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.compare-row{display:grid;grid-template-columns:1fr 180px 180px;border-bottom:1px solid var(--line);align-items:stretch}
+.compare-row:last-child{border-bottom:0}
+.compare-row>div{padding:13px 15px}
+.compare-row .metric-name{font-weight:800;color:var(--muted);background:#f6f7f8}
+.compare-row .value{font:900 17px "Courier New",monospace;text-align:center}
+.cmp-good{background:#e8f6ee!important;color:#207147!important}
+.cmp-bad{background:#fae9e9!important;color:#a83232!important}
+.cmp-neutral{background:#fff!important;color:var(--ink)!important}
+.compare-legend{display:flex;gap:13px;align-items:center;color:var(--muted);font-size:11px;margin:10px 0 0}
+.legend-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}
+.dot-good{background:var(--good)}.dot-bad{background:var(--bad)}.dot-neutral{background:#adb5bd}
+.delete-project{border:1px solid #e8bcbc;background:#483036;color:#ffc4bf;border-radius:10px;padding:9px 12px;font-weight:800}
+@media(max-width:1100px){.car-cards{grid-template-columns:repeat(3,1fr)}.race-gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:800px){.car-cards{grid-template-columns:repeat(2,1fr)}.race-gallery{grid-template-columns:repeat(2,1fr)}.compare-car{grid-template-columns:110px 1fr}.compare-car img{width:110px;height:90px}.compare-row{grid-template-columns:1fr 120px 120px}}
+@media(max-width:560px){.car-cards{grid-template-columns:1fr 1fr}.car-card img{height:115px}.race-gallery{grid-template-columns:1fr 1fr}.compare-pickers{grid-template-columns:1fr}.compare-pickers .versus{height:auto}.compare-cars{grid-template-columns:1fr}.compare-row{grid-template-columns:1fr 95px 95px}.compare-row>div{padding:10px 8px}.compare-row .value{font-size:13px}}
+
+
+
+/* Mobile + desktop compatibility patch */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,a,input,select,textarea{touch-action:manipulation}
+.mobile-nav{display:none}
+
+@media(max-width:760px){
+  body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+  header{height:64px;padding:0 12px;gap:10px}
+  .brand img{height:42px;max-width:180px;object-fit:contain}
+  .save{margin-left:auto;min-height:44px;padding:10px 13px}
+  .main{padding:14px 11px calc(30px + env(safe-area-inset-bottom))}
+  .nav{display:none!important}
+  .mobile-nav{
+    display:grid;grid-template-columns:repeat(6,1fr);position:fixed;z-index:1000;
+    left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));
+    min-height:64px;padding:6px;border:1px solid #ffffff26;border-radius:16px;
+    background:rgba(27,31,35,.96);box-shadow:0 12px 34px #0006;backdrop-filter:blur(16px);
+    -webkit-backdrop-filter:blur(16px)
+  }
+  .mobile-nav button{
+    border:0;background:transparent;color:#cbd2d8;border-radius:11px;min-width:0;min-height:52px;
+    padding:5px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    font-size:9px;font-weight:800;line-height:1.05
+  }
+  .mobile-nav button .mi{font-size:18px;line-height:1}
+  .mobile-nav button.active{background:var(--orange);color:#fff}
+  .hero{min-height:390px;border-radius:16px}
+  .hero-copy{padding:30px 20px 28px}
+  .hero h1{font-size:clamp(42px,13vw,56px)}
+  .hero p{font-size:15px}
+  .actions .primary,.actions .ghost{min-height:44px}
+  .metrics{grid-template-columns:1fr 1fr;gap:8px}
+  .metric{min-height:94px;padding:13px}
+  .metric b{font-size:22px}
+  .grid2,.grid3,.forms,.setup-layout{grid-template-columns:1fr!important}
+  .head{align-items:flex-start;flex-direction:column}
+  .head h1{font-size:38px}
+  .head>.primary,.head>select{width:100%;min-height:44px}
+  .panel{padding:16px;border-radius:13px}
+  .photo-panel{padding:0}
+  .photo-panel>img{height:260px}
+  .quick{grid-template-columns:1fr 1fr 1fr;gap:7px}
+  .quick>div{padding:11px 9px;font-size:11px}
+  .quick b{font-size:20px}
+  .folder-tabs{flex-wrap:nowrap;overflow-x:auto;padding:0 0 5px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .folder-tabs::-webkit-scrollbar{display:none}
+  .folder-tabs button{flex:0 0 auto;min-height:42px}
+  .tabs{scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .tabs::-webkit-scrollbar{display:none}
+  .car-cards{grid-template-columns:1fr 1fr;gap:9px}
+  .car-card{min-height:0}
+  .car-card img{height:118px}
+  .car-card .card-body{padding:10px}
+  .car-card h3{font-size:15px}
+  .car-card .mini-stats{gap:6px;flex-wrap:wrap;font-size:10px}
+  .race-gallery{grid-template-columns:1fr 1fr;gap:6px}
+  .race-gallery figure,.race-gallery img{min-height:120px}
+  .race-gallery img{max-height:180px}
+  .compare-pickers{grid-template-columns:1fr;gap:8px}
+  .compare-pickers .versus{height:auto;padding:1px 0}
+  .compare-cars{grid-template-columns:1fr}
+  .compare-car{grid-template-columns:105px 1fr;gap:11px;padding:10px}
+  .compare-car img{width:105px;height:88px}
+  .compare-car h2{font-size:18px}
+  .compare-table{overflow:visible}
+  .compare-row{grid-template-columns:1fr 1fr}
+  .compare-row .metric-name{grid-column:1/-1;padding:8px 10px;border-bottom:1px solid var(--line);font-size:11px}
+  .compare-row .value{padding:10px 6px;font-size:14px;word-break:break-word}
+  .compare-legend{flex-wrap:wrap}
+  .parts{-webkit-overflow-scrolling:touch}
+  .partrow{min-width:860px}
+  .calcHero{padding:22px 18px;align-items:flex-start;flex-direction:column}
+  .calcHero strong{font-size:42px}
+  .tools button,.primary,.ghost,.title-row button,.delete-project{min-height:44px}
+  input,select,textarea{font-size:16px;min-height:44px} /* prevents iPhone zoom-on-focus */
+  textarea{min-height:110px}
+}
+
+@media(max-width:560px){
+  .fields{grid-template-columns:1fr!important}
+  .car-cards{grid-template-columns:1fr}
+  .car-card{display:grid;grid-template-columns:128px 1fr;min-height:128px}
+  .car-card img{width:128px;height:100%;min-height:128px}
+  .car-card .number{left:7px;top:7px}
+  .car-card .card-body{min-width:0}
+  .photos{grid-template-columns:1fr}
+  .cost{grid-template-columns:1fr 88px 36px}
+  .todo{grid-template-columns:38px 1fr 38px}
+  .race-gallery{grid-template-columns:1fr 1fr}
+  .triple{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+  .compare-row .value{font-size:13px}
+  .partrow{min-width:780px}
+}
+
+@media(max-width:390px){
+  .brand img{height:38px;max-width:145px}
+  .save{padding:9px 10px;font-size:12px}
+  .mobile-nav{left:5px;right:5px;bottom:calc(5px + env(safe-area-inset-bottom));padding:4px}
+  .mobile-nav button{font-size:8px;padding:4px 1px}
+  .mobile-nav button .mi{font-size:16px}
+  .main{padding-left:8px;padding-right:8px}
+  .hero-copy{padding:26px 16px}
+  .hero h1{font-size:42px}
+  .metrics{grid-template-columns:1fr}
+  .metric:last-child{grid-column:auto}
+  .quick{grid-template-columns:1fr}
+  .race-gallery{grid-template-columns:1fr}
+  .car-card{grid-template-columns:112px 1fr}
+  .car-card img{width:112px;min-height:122px}
+}
+
+</style>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Rokkiralli Garage">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="application-name" content="Rokkiralli Garage">
+<link rel="stylesheet" href="./power.css">
+<link rel="stylesheet" href="./results.css">
+<link rel="stylesheet" href="./theme.css">
+<link rel="stylesheet" href="./hud.css">
+<link rel="stylesheet" href="./account.css"><link rel="stylesheet" href="./preferences.css"><script src="./account-store.js"></script><script src="./translations.js"></script><script src="./preferences.js"></script></head><body><div class="shell"><header><button class="brand logo-mark" onclick="showPage('dashboard')" aria-label="Rokkiralli – till huvudsidan"><img src="./assets/rokkiralli-logo.png" alt="Rokkiralli Ry" width="597" height="221"></button><span class="hud-header-label" id="hudPageLabel">Garage</span><button id="hudMenu" aria-label="Öppna alla menyer">☰ Meny</button><button id="accountButton" aria-haspopup="dialog">◎ Konto</button><button class="save" onclick="save(true)">Spara</button></header>
+<nav class="mobile-nav hud-dock" aria-label="Snabbmeny"><button data-page="dashboard" onclick="showPage('dashboard')"><span class="mi">⌂</span><span>Hem</span></button><button data-page="projects" onclick="showPage('projects')"><span class="mi">▱</span><span>Garage</span></button><button data-page="results" onclick="showPage('results')"><span class="mi">▦</span><span>Resultat</span></button><button data-page="drivers" onclick="showPage('drivers')"><span class="mi">◎</span><span>Förare</span></button><button id="hudMore"><span class="mi">⋯</span><span>Mer</span></button></nav>
+<main class="main">
+<section id="dashboard" class="page active"><div class="account-banner"><i></i><span id="accountBannerText">Lokalt garage</span></div>
+ <div class="home-heading"><div><div class="kicker">DITT GARAGE</div><h1 id="homeCarName" translate="no">Välj din bil</h1><p id="homeCarMeta" translate="no"></p></div><label class="home-car-choice"><span>Byt bil</span><select id="homeCarSelect" translate="no" aria-label="Välj aktiv bil"></select></label></div>
+ <div class="home-gallery-wrap"><div class="gallery-toolbar"><h2>Mitt bildgalleri</h2><button type="button" id="galleryAdd" class="primary">+ Lägg till bilder</button><input type="file" id="galleryFiles" accept="image/*" multiple hidden></div><p id="galleryStatus" role="status" aria-live="polite"></p><div id="homeGallery" class="home-gallery" tabindex="0" aria-label="Bildgalleri. Svep eller använd piltangenterna."></div><div class="home-gallery-foot"><span id="homePhotoCount">Svep bland bilderna</span><div><button id="homePhotoPrev" aria-label="Föregående bild">←</button><button id="homePhotoNext" aria-label="Nästa bild">→</button></div></div></div>
+ <div class="home-bottom"><div><div id="metrics" class="home-metrics"></div><div class="home-shortcuts"><button onclick="showPage('projects')">Öppna bilen ↗</button><button onclick="showPage('power')">Mät effekt ↗</button></div></div>
+ <article class="home-results"><div class="title-row"><div><span class="kicker">SENASTE TÄVLINGEN</span><h2 id="homeRaceTitle">Hämtar resultat…</h2></div><button id="homeRaceRefresh" aria-label="Uppdatera resultat">↻</button></div><div class="home-result-filters"><input id="homeRaceSearch" type="search" placeholder="Namn eller tävlingsnummer" aria-label="Sök i senaste tävlingen"><select id="homeRaceClass" aria-label="Filtrera klass"><option value="">Alla klasser</option></select></div><div id="homeRaceRows" class="home-result-list"></div><small id="homeRaceStatus" role="status"></small><button id="homeRaceOpen" class="text-button">Alla heat & resultat ↗</button></article></div>
+</section>
+
+<section id="projects" class="page">
+<div class="head"><div><div class="kicker" style="color:var(--od)">BILBYGGARE</div><h1>Bilgarage</h1><p>Sortera bilar i mappar, spara chaufförer, stats, todo, kostnader och bilder.</p></div><button class="primary" onclick="addProject()">+ Ny bil</button></div>
+<div id="folderTabs" class="folder-tabs"></div>
+<div id="carCards" class="car-cards"></div>
+<div class="forms">
+  <article class="panel">
+    <h2>Grunddata</h2>
+    <div class="fields">
+      <label class="field"><span>Projektnamn / smeknamn</span><input id="pName"></label>
+      <label class="field"><span>Bilmodell</span><input id="pModel"></label>
+      <label class="field"><span>Startnummer</span><input id="pNumber" placeholder="t.ex. J11"></label>
+      <label class="field"><span>Chaufför / chaufförer</span><input id="pDrivers" placeholder="Separera flera med komma"></label>
+      <label class="field"><span>Mapp</span><select id="pFolder"><option value="current">Nuvarande bilar</option><option value="previous">Tidigare bilar</option><option value="idea">Bilbygge idéer</option></select></label>
+      <label class="field"><span>Klass</span><select id="pClass"><option>Vetari</option><option>Kardaani</option><option>Junior</option><option>Senior</option><option>Lady</option><option>Super</option><option>Super Senior</option></select></label>
+      <label class="field"><span>Vikt kg</span><input id="pWeight" type="number"></label>
+      <label class="field"><span>Effekt hk</span><input id="pHp" type="number"></label>
+      <label class="field"><span>Vridmoment Nm</span><input id="pTorque" type="number"></label>
+    </div>
+    <div id="ratioBox" class="ratio"></div>
+  </article>
+  <article class="panel"><div class="title-row"><h2>Todo-lista</h2><button onclick="addTask()" aria-label="Lägg till uppgift">+</button></div><div id="todos"></div></article>
+  <article class="panel"><div class="title-row"><h2>Inköp & kostnader</h2><button onclick="addCost()" aria-label="Lägg till inköp eller kostnad">+</button></div><div id="costs"></div><div class="total"><span>Totalt</span><b id="totalCost"></b></div></article>
+  <article class="panel"><h2>Före / efter</h2><div class="photos"><label class="photo"><img id="before"><input id="beforeFile" type="file" accept="image/*"><div class="hint">Klicka för att byta före-bild</div></label><label class="photo"><img id="after"><input id="afterFile" type="file" accept="image/*"><div class="hint">Klicka för att byta efter-bild</div></label></div></article>
+</div>
+<article class="panel" style="margin-top:17px"><div class="title-row"><h2>Anteckningar</h2><button class="delete-project" style="width:auto;height:auto;background:#483036;color:#ffc4bf" onclick="deleteProject()">Ta bort bil</button></div><textarea id="pNotes"></textarea></article>
+</section>
+<section id="compare" class="page">
+<div class="head"><div><div class="kicker" style="color:var(--od)">SIDE BY SIDE</div><h1>Jämför bilar</h1><p>Grönt betyder att bilen är bättre på just den punkten. Rött betyder sämre än bilen bredvid.</p></div></div>
+<div class="compare-pickers">
+  <label class="field"><span>Bil 1</span><select id="compareA" translate="no" onchange="renderCompare()"></select></label>
+  <div class="versus">VS</div>
+  <label class="field"><span>Bil 2</span><select id="compareB" translate="no" onchange="renderCompare()"></select></label>
+</div>
+<div id="compareView"></div>
+<div class="compare-legend"><span><i class="legend-dot dot-good"></i>Bättre</span><span><i class="legend-dot dot-bad"></i>Sämre</span><span><i class="legend-dot dot-neutral"></i>Lika / uppgift saknas</span></div>
+</section>
+<section id="setups" class="page"><div class="head"><div><div class="kicker" style="color:var(--od)">RACE DATA</div><h1>Setup-databas</h1><p>Logga samma saker varje tävling och se vad som fungerade bäst.</p></div><select id="setupProject" translate="no"></select></div><div id="bestSetup"></div><div class="setup-layout"><article class="panel"><h2>Ny tävlingslogg</h2><div class="fields"><label class="field"><span>Bana</span><input id="sTrack" value="Akaa Daytona Circuit"></label><label class="field"><span>Datum</span><input id="sDate" type="date"></label><label class="field"><span>Väder</span><select id="sWeather"><option>Torrt</option><option>Fuktigt</option><option>Regn</option><option>Snö</option></select></label><label class="field"><span>Temperatur °C</span><input id="sTemp" type="number" value="10"></label><label class="field"><span>Däck</span><input id="sTire" value="195/65R15"></label><label class="field"><span>Däcktryck fram bar</span><input id="sFp" type="number" step=".05" value="1.70"></label><label class="field"><span>Däcktryck bak bar</span><input id="sRp" type="number" step=".05" value="1.85"></label><label class="field"><span>Camber fram °</span><input id="sCamber" type="number" step=".1" value="-1.5"></label><label class="field"><span>Toe fram mm</span><input id="sToe" type="number" step=".05" value="0"></label><label class="field"><span>Höjd fram mm</span><input id="sRide" type="number" value="140"></label><label class="field"><span>Dämpning 1–10</span><input id="sDamp" type="number" value="5"></label><label class="field"><span>Bästa tid s</span><input id="sTime" type="number" step=".01" value="0"></label></div><label class="field" style="margin-top:11px"><span>Kommentar</span><textarea id="sNotes"></textarea></label><button class="primary" style="width:100%;margin-top:11px" onclick="addSetup()">+ Logga setup</button></article><div><h2>Historik</h2><div id="history"></div></div></div></section>
+<section id="parts" class="page"><div class="head"><div><div class="kicker" style="color:var(--od)">PASSAR IGEN</div><h1>Reservdelsregister</h1><p>Spara artikelnummer och specifikationer till nästa beställning.</p></div><button class="primary" onclick="addPart()">+ Ny del</button></div><div class="search">🔎 <input id="search" placeholder="Sök bil, regnr, olja, filter, artikelnummer..." oninput="renderParts()"></div><div class="parts"><div class="partrow headrow"><span>Bil</span><span>Reg.nr</span><span>Kategori</span><span>Märke</span><span>Artikelnummer</span><span>Spec</span><span>Pris €</span><span></span></div><div id="partRows"></div></div></section>
+<section id="calcs" class="page"><div class="head"><div><div class="kicker" style="color:var(--od)">RACE MATH</div><h1>Kalkylatorer</h1><p>Vikt, effekt, däck och budget.</p></div></div><div class="calcHero"><div><small>VIKT / EFFEKT</small><strong id="bigRatio"></strong><em id="bigGrade"></em></div><p><b>Under 5,0 kg/hk klassas som bra.</b><br>5,0–7,0 kg/hk är okej. Över 7,0 kg/hk klassas som tungt.</p></div><div class="grid3"><article class="panel"><h2>Vikt / effekt</h2><label class="field"><span>Vikt kg</span><input id="cW" type="number" value="1320" oninput="calcs()"></label><label class="field"><span>Effekt hk</span><input id="cHp" type="number" value="240" oninput="calcs()"></label><div class="result"><span>kg per hk</span><b id="cRatio"></b></div><div class="result"><span>hk per ton</span><b id="cTon"></b></div></article><article class="panel"><h2>Viktminskning</h2><label class="field"><span>Ta bort kg</span><input id="cCut" type="number" value="80" oninput="calcs()"></label><div class="result"><span>Ny vikt</span><b id="cNW"></b></div><div class="result"><span>Ny kg/hk</span><b id="cNR"></b></div></article><article class="panel"><h2>Kostnad / effekt</h2><label class="field"><span>Projektkostnad €</span><input id="cCost" type="number" value="2200" oninput="calcs()"></label><div class="result"><span>€ per hk</span><b id="cEPH"></b></div></article><article class="panel"><h2>Däcktryck</h2><label class="field"><span>bar</span><input id="cBar" type="number" step=".05" value="1.80" oninput="calcs()"></label><div class="result"><span>PSI</span><b id="cPsi"></b></div><div class="result"><span>kPa</span><b id="cKpa"></b></div></article><article class="panel"><h2>Däckdimension</h2><div class="triple"><label class="field"><span>Bredd</span><input id="cWidth" type="number" value="195" oninput="calcs()"></label><label class="field"><span>Profil</span><input id="cProfile" type="number" value="65" oninput="calcs()"></label><label class="field"><span>Fälg</span><input id="cRim" type="number" value="15" oninput="calcs()"></label></div><div class="result"><span>Diameter</span><b id="cDia"></b></div><div class="result"><span>Omkrets</span><b id="cCirc"></b></div></article><article class="panel"><h2>Backup</h2><p style="color:var(--muted)">Exportera bilgaraget till en JSON-fil. Konto → Exportera allt inkluderar även förarprofiler och sparade mätningar.</p><div class="tools"><button onclick="exportData()">Exportera</button><button onclick="document.getElementById('importFile').click()">Importera</button><input id="importFile" type="file" accept=".json" hidden></div></article></div><div class="note">Uppgifterna sparas i ditt konto och synkroniseras mellan dina enheter. Se synkstatus under Konto.</div></section>
+<section id="power" class="page">
+ <div class="head"><div><div class="kicker" style="color:var(--od)">KAMERA + GPS</div><h1>Effektmätning</h1><p>Kamera, GPS och effekt i samma ögonblick.</p></div><div class="power-actions"><button data-info="powerInfo" aria-label="Så fungerar effektmätningen">ⓘ Info</button><button class="primary" id="pwDemo">Prova demo</button></div></div>
+ <div class="power-layout">
+  <article class="panel"><h2>1. Förbered bilen</h2>
+  <fieldset id="pwSettings" class="power-settings"><div class="fields">
+   <label class="field"><span>Bil</span><select id="pwCar" translate="no"></select></label>
+   <label class="field"><span>Totalvikt inkl. förare & bränsle, kg</span><input id="pwMass" type="number" min="100" max="10000" step="1" value="1320"></label>
+   <label class="field"><span>Underlag (förvalt rullmotstånd)</span><select id="pwSurface"><option value=".015">Torr asfalt</option><option value=".025">Hård grusväg</option><option value=".045">Löst grus</option><option value=".06">Snö / mjukt underlag</option></select></label>
+   <label class="field"><span>Växel under hela accelerationen</span><input id="pwGearName" value="3"></label>
+   <label class="field"><span>Växelutväxling</span><input id="pwGear" type="number" min=".1" max="10" step=".001" value="1.36"></label>
+   <label class="field"><span>Slutväxel</span><input id="pwFinal" type="number" min=".1" max="10" step=".001" value="3.89"></label>
+   <label class="field"><span>Däckets rullomkrets, m</span><input id="pwCirc" type="number" min=".5" max="5" step=".001" value="1.99"></label>
+   <label class="field"><span>Varvtalskälla</span><select id="pwRpmMode"><option value="manual">Avläs video manuellt</option><option value="analog">Analog mätare – kameraavläsning (beta)</option><option value="gear">Beräkna från fart & utväxling</option></select></label>
+  </div><details><summary>Körmotstånd & mätinställningar</summary><div class="fields">
+   <label class="field"><span>Rullmotstånd Crr (antagande)</span><input id="pwCrr" type="number" min="0" max=".2" step=".001" value=".015"></label>
+   <label class="field"><span>Luftmotstånd Cd × frontarea, m²</span><input id="pwCda" type="number" min="0" max="5" step=".01" value=".7"></label>
+   <label class="field"><span>Luftdensitet, kg/m³</span><input id="pwRho" type="number" min=".5" max="2" step=".001" value="1.225"></label>
+   <label class="field"><span>Motvind m/s (medvind negativt)</span><input id="pwWind" type="number" min="-30" max="30" step=".1" value="0"></label>
+   <label class="field"><span>Lutning % (+ uppför, − nedför)</span><input id="pwGrade" type="number" min="-30" max="30" step=".1" value="0"></label>
+   <label class="field"><span>Rotationsmassor, tillägg %</span><input id="pwRot" type="number" min="0" max="30" step=".5" value="3"></label>
+   <label class="field"><span>Drivlinans verkningsgrad % (antagande)</span><input id="pwEta" type="number" min="30" max="100" step="1" value="85"></label>
+   <label class="field"><span>Utjämningsfönster, sekunder</span><input id="pwWindow" type="number" min="2" max="10" step=".5" value="4"></label>
+   <label class="field"><span>Största GPS-positionfel, m</span><input id="pwAccuracy" type="number" min="1" max="100" step="1" value="20"></label>
+  </div></details></fieldset>
+  
+  <label class="power-check"><input id="pwSafe" type="checkbox"><span>Telefonen är fast monterad och mätningen görs på avstängt område. Jag hanterar den endast när bilen står still.</span></label>
+  <h2 style="margin-top:24px">2. Kamera & GPS</h2>
+  <div class="power-actions"><button id="pwPrepare" class="primary">Aktivera kamera & GPS</button><button id="pwStart" disabled>Starta mätning</button><button id="pwStop" disabled>Stoppa</button><button id="pwRelease" disabled>Stäng sensorer</button></div>
+  <div id="pwStatus" class="power-status" role="status" aria-live="polite">Öppna appen på HTTPS i Safari/Chrome för att mäta. Demo och analys kan användas utan sensorer.</div>
+  <div class="power-live"><div><span>GPS-fart</span><b id="pwLiveSpeed">–</b></div><div><span>Sträcka</span><b id="pwLiveDistance">–</b></div><div><span>Tid</span><b id="pwLiveTime">–</b></div></div>
+  <details><summary>Analog mätare: kalibrering</summary><p class="power-help">Håll hela varvtalsmätaren i bild. Klicka först på nålens centrum, sedan på skalans låga värde och slutligen på det höga värdet. Fäst kameran så mätaren ligger kvar i samma position. Kameraavläsningen fungerar bäst med tydlig röd nål på mörk bakgrund; kontrollera alltid mot filmen.</p>
+   <div class="fields"><label class="field"><span>Lågt skalvärde, rpm</span><input id="pwRpmLow" type="number" min="0" max="30000" value="0"></label><label class="field"><span>Högt skalvärde, rpm</span><input id="pwRpmHigh" type="number" min="1" max="30000" value="8000"></label><label class="field"><span>Skalans riktning (i bilden)</span><select id="pwDirection"><option value="1">Medurs</option><option value="-1">Moturs</option></select></label><label class="field"><span>Nåltyp</span><select id="pwNeedle"><option value="red">Röd / orange</option><option value="white">Ljus / vit (mer känslig)</option></select></label></div>
+   <div class="power-actions"><button id="pwCalibrate">Kalibrera med tre klick</button><button id="pwCalClear">Rensa kalibrering</button></div><p id="pwCalStatus" class="power-help">Ingen kalibrering.</p>
+  </details>
+ </article>
+ <article class="panel"><h2>3. Synkad analys</h2>
+  <div id="pwVideoWrap" class="power-video-wrap"><video id="pwVideo" muted playsinline preload="metadata" controls></video><canvas id="pwOverlay" aria-label="Kalibrera mätaren"></canvas></div>
+  <div class="fields"><label class="field"><span>Videooffset, s: video = GPS-tid + offset</span><input id="pwOffset" type="number" step=".01" value="0"></label><label class="field"><span>Visa kurva</span><select id="pwMetric"><option value="wheel">Hjuleffekt, hk</option><option value="engine">Uppskattad motoreffekt, hk</option><option value="speed">Hastighet, km/h</option><option value="rpm">Varvtal, rpm</option></select></label><label class="field"><span>Analysera från, s</span><input id="pwFrom" type="number" min="0" step=".1" value="0"></label><label class="field"><span>Analysera till, s (tomt = slut)</span><input id="pwTo" type="number" min="0" step=".1" placeholder="Slut"></label></div>
+  <canvas id="pwChart" class="power-chart" aria-label="Effektkurva. Dra markören eller använd tidsreglaget nedanför."></canvas>
+  <label class="field"><span id="pwCursorLabel">Dra i grafen eller flytta tidsreglaget</span><input id="pwScrub" type="range" min="0" max="1" step=".01" value="0" disabled></label>
+  <div class="power-readout"><div><span>Hjuleffekt • beräknad</span><b id="pwWheel">–</b></div><div><span>Motoreffekt • uppskattad</span><b id="pwEngine">–</b></div><div><span>Motorvridmoment • uppskattat</span><b id="pwTorque">–</b></div><div><span>GPS-hastighet</span><b id="pwSpeed">–</b></div><div><span>Varvtal</span><b id="pwRpm">–</b></div><div><span>Sträcka • GPS-baserad</span><b id="pwDistance">–</b></div></div>
+  <div class="fields"><label class="field"><span>Avläst rpm vid markören</span><input id="pwManualRpm" type="number" min="1" max="30000" step="50" placeholder="Läs av filmen"></label><div class="power-actions"><button id="pwAddRpm">Spara rpm-punkt</button><button id="pwClearRpm">Rensa manuella punkter</button></div></div>
+  <p id="pwNotes" class="power-status">Ingen mätning laddad.</p>
+  <div class="power-actions"><button id="pwSave" disabled>Spara mätning + video</button><button id="pwExport" disabled>Exportera mätpaket</button><button id="pwVideoExport" disabled>Hämta video</button><button id="pwDelete" disabled>Radera vald mätning</button></div>
+  <label class="field"><span>Sparade mätningar i ditt konto</span><select id="pwRuns" class="power-runs"><option value="">Välj mätning</option></select></label>
+  <details><summary>Importera mätning eller koppla annan video</summary><div class="fields"><label class="field"><span>Mätpaket .json (inklusive video)</span><input id="pwImport" type="file" accept=".json,application/json"></label><label class="field"><span>Video till aktuell mätning</span><input id="pwVideoImport" type="file" accept="video/*"></label></div><p class="power-help">Vid annan video: justera offset tills bild och GPS-tid stämmer. Mätpaket sparas separat från garagets vanliga backup och kan innehålla dina GPS-koordinater.</p></details>
+  
+ </article>
+ </div>
+</section>
+
+<section id="results" class="page">
+ <div class="head"><div><div class="kicker" style="color:var(--od)">ROKKIRALLI.INFO</div><h1>Tulostaulu & resultat</h1><p>Hela tävlingshelgen, arkivet, klasspoängen och dina heat.</p></div><button id="rsRefresh" class="primary">Uppdatera nu</button></div>
+ <div class="rs-status" id="rsStatus" role="status" aria-live="polite">Öppna fliken för att hämta publicerade resultat.</div>
+ <nav class="rs-tabs" aria-label="Resultatvyer"><button data-rs-tab="weekend" class="active">Helgen</button><button data-rs-tab="archive">Alla tävlingar</button><button data-rs-tab="points">Pistepörssi</button><button data-rs-tab="heats">Mina heat</button></nav>
+ <div class="rs-pane active" id="rs-weekend">
+  <article class="panel"><div class="title-row"><div><span id="rsEventState" class="rs-eyebrow">Aktuell publicering</span><h2 id="rsEventTitle">Hämtar tävling…</h2></div><a id="rsEventSource" target="_blank" rel="noopener">Tävlingsinfo ↗</a></div>
+   <p class="rs-help" id="rsEventInfo"></p><div id="rsDayButtons" class="rs-day-buttons"></div><div class="rs-viewer-toolbar"><span id="rsSheetTitle">Tulostaulu</span><a id="rsOriginalSheet" target="_blank" rel="noopener" hidden>Öppna originalblad ↗</a><button id="rsFindHere">Sök tävlingsnummer här</button></div>
+   <div id="rsSheetEmpty" class="rs-empty">Tävlingsbladen visas här när de har publicerats.</div><iframe id="rsSheetFrame" title="Rokkiralli tulostaulu" class="rs-sheet-frame" loading="lazy" referrerpolicy="no-referrer" hidden></iframe>
+   <div id="rsOtherFiles" class="rs-file-list"></div>
+  </article>
+ </div>
+ <div class="rs-pane" id="rs-archive"><article class="panel"><h2>Tävlingsarkiv</h2><div class="rs-filters"><label class="field"><span>År</span><select id="rsYear"><option value="all">Alla år</option></select></label><label class="field"><span>Sök bana eller datum</span><input id="rsArchiveSearch" type="search" placeholder="Akaa, Pihtipudas, 2025…"></label></div><p class="rs-help" id="rsArchiveCount"></p><div id="rsEvents" class="rs-event-grid"></div><details><summary>Äldre säsongsresultat och arkivets täckning</summary><p class="rs-help">Här visas alla tävlingar och sidor som hittas i Rokkirallis offentliga kisainfo-arkiv. Äldre års resultat kan finnas endast som säsongstabell eller PDF. Borttagna eller opublicerade tulostaulu-filer går inte att återställa här.</p><div id="rsSeasons" class="rs-file-list"></div></details></article></div>
+ <div class="rs-pane" id="rs-points"><article class="panel"><h2>Senaste publicerade pistepörssi</h2><p class="rs-help">Sommar och vinter visas separat, med årtal. Originalfilen begärs när du öppnar den; serverns filcache är högst en minut. ”Hämtad” betyder när appen läste källan, inte att arrangören ändrade resultatet då.</p><div class="rs-filters"><label class="field"><span>Säsong</span><select id="rsPointSeason"><option>Sommar</option><option>Vinter</option></select></label><label class="field"><span>Visa år</span><select id="rsPointYear"><option value="latest">Senaste publicerade per klass</option></select></label></div><div id="rsPointCards" class="rs-point-grid"></div><div id="rsPdfPanel" hidden><div class="rs-viewer-toolbar"><b id="rsPdfTitle"></b><a id="rsPdfOriginal" target="_blank" rel="noopener">Original PDF ↗</a></div><p class="rs-help" id="rsPdfStatus"></p><iframe id="rsPdfFrame" title="Pistepörssi PDF" class="rs-sheet-frame" hidden></iframe></div></article></div>
+ <div class="rs-pane" id="rs-heats"><article class="panel"><h2>Alla heat för ett tävlingsnummer</h2><p class="rs-help">Sök över båda tävlingsdagarna. Ange exempelvis J11 eller V65. För ett nummer utan bokstav kan du välja klass, så att olika förare med samma nummer hålls isär.</p><div class="rs-filters rs-heat-filters"><label class="field"><span>Tävling</span><select id="rsHeatEvent"></select></label><label class="field"><span>Tävlingsnummer</span><input id="rsNumber" placeholder="J11" autocomplete="off" maxlength="12"></label><label class="field"><span>Klass (vid nummer utan bokstav)</span><select id="rsClass"><option value="">Alla klasser</option><option>Junior</option><option>Lady</option><option>Vetari</option><option>Kardaani</option><option>Super</option><option>Senior</option><option>Super Senior</option></select></label></div><div id="rsCarShortcuts" class="rs-car-shortcuts"></div><div class="rs-actions"><button id="rsSearchHeats" class="primary">Visa alla heat</button><button id="rsShowEvent">Visa tävlingens tulostaulu</button></div><p id="rsHeatStatus" class="rs-status" role="status">Välj tävling och tävlingsnummer.</p><div id="rsHeatCards" class="rs-heat-grid"></div><details><summary>Så tolkas heatlistan</summary><p class="rs-help">Appen läser publicerade heatblock i kalkylbladet och matchar hela tävlingsnumret i startlistan eller resultatlistan. Heatnumret, radnumret och andra klasser räknas inte som träffar. Båda listorna visas som i originalet, och din bil markeras. Källans bokstavskoder behålls. En placering i resultatlistan är inte alltid samma sak som en godkänd målgång. Startlistad är inte bevis för att bilen faktiskt startade.</p><p class="rs-help">Om ett blad inte kan läsas, har ett okänt format eller saknar publicerade heat visas sökningen som ofullständig. Kontrollera då originalbladet. Googles publicering kan ha fördröjning.</p></details></article></div>
+ <details class="panel rs-settings"><summary>Uppdatering och anslutning</summary><p class="rs-help">Appen kontrollerar resultat medan denna flik är öppen. Källförteckningen kontrolleras var femte minut, vald tävling och öppet blad varje minut. Publicering hos Google eller arrangören kan dröja. Senast hämtad tid och eventuell sparad kopia visas alltid.</p><label class="field"><span>Resultatserver (standard: samma webbplats)</span><input id="rsApi" placeholder="/api/results" value="/api/results"></label><div class="rs-actions"><button id="rsSaveApi">Spara anslutning</button><a href="http://www.rokkiralli.info/" target="_blank" rel="noopener">Rokkirallis infosida ↗</a><a href="http://www.rokkiralli.info/tulokset.htm" target="_blank" rel="noopener">Officiella resultat ↗</a></div><p class="rs-help">Det medföljande serverstödet krävs för automatisk upptäckt av nya filer och sökning i valfria tävlingar. Utan server visas tydligt daterade sparade källor. Det inbäddade Google-bladet kan fortfarande visa arrangörens aktuella innehåll, men länken kan tillhöra en äldre tävling.</p></details>
+</section>
+
+<section id="drivers" class="page"><div class="head"><div><div class="kicker">FÖRARPROFIL</div><h1>Alla dina tävlingar.</h1><p>Historik, finaler och utveckling över tid.</p></div><button data-info="driverInfo" aria-label="Om förarstatistiken">ⓘ Info</button></div>
+<article class="panel"><div class="driver-search"><label class="field"><span>Namn eller publicerat tävlingsnamn</span><input id="driverName" list="driverNames" placeholder="Förnamn Efternamn / tävlingsnamn" autocomplete="name"><datalist id="driverNames" translate="no"></datalist></label><button id="driverScan" class="primary">Sök hela arkivet</button><button id="driverStop" hidden>Stoppa</button></div><details><summary>Namnvarianter & sökning</summary><label class="field"><span>Andra namn i resultatlistorna, ett per rad</span><textarea id="driverAliases" rows="2" placeholder="Tidigare namn eller annan stavning"></textarea></label><label class="field"><span>Sökperiod</span><select id="driverScanYear"><option value="all">Alla publicerade år</option></select></label><label class="power-check"><input type="checkbox" id="driverForce"><span>Läs om tidigare kontrollerade tävlingar från källan</span></label></details><progress id="driverProgress" max="1" value="0" hidden></progress><p id="driverCoverage" class="driver-coverage" role="status">Sök på namn för att läsa tillgängliga tävlingsarkiv. Sökningen kan ta flera minuter.</p></article>
+<div id="driverMetrics" class="driver-metrics"></div><div class="driver-layout"><article class="panel"><h2>Finalfördelning</h2><div id="driverFinals" class="driver-bars"></div><p id="driverDenominator" class="rs-help"></p></article><article class="panel"><h2>Kördata</h2><div id="driverDriving" class="driver-driving"></div><p class="rs-help">Varvtid, sträcka och körtid visas när de har lagts in för en klassstart. Kamera/GPS-videor kopplas inte till en förare automatiskt.</p></article></div>
+<article class="panel"><div class="title-row"><h2>Tävlingshistorik</h2><button id="driverExport">Exportera profil</button></div><div class="rs-filters"><input type="search" id="driverFilter" placeholder="Sök tävling, klass eller år" aria-label="Sök förarhistorik"><select id="driverClass" aria-label="Filtrera förarstatistik på klass"><option value="">Alla klasser</option></select></div><div id="driverHistory"></div><details><summary>Koppla ditt nummer i ett äldre blad utan förarnamn</summary><p class="rs-help">Bekräfta förare, tävling, dag, klass och nummer. Därefter kan appen läsa heaten och räkna statistik även om bladet saknar namnlista.</p><form id="driverLink"><div class="fields"><label class="field"><span>Tävling</span><select id="dlEvent" required></select></label><label class="field"><span>Tävlingsdag</span><input id="dlDate" type="date" required></label><label class="field"><span>Klass</span><select id="dlClass"></select></label><label class="field"><span>Nummer (utan klassbokstav)</span><input id="dlNumber" type="number" min="1" max="99999" required></label></div><label class="power-check"><input type="checkbox" required><span>Jag har kontrollerat att numret tillhör den valda föraren i denna klass just denna dag.</span></label><button type="submit" id="dlSave">Koppla & läs heat</button><p id="dlStatus" role="status"></p></form></details><details><summary>Komplettera en tävling som saknas</summary><form id="driverManual"><div class="fields"><label class="field"><span>Tävling / bana</span><input id="dmEvent" required></label><label class="field"><span>Datum</span><input id="dmDate" type="date" required></label><label class="field"><span>Klass</span><select id="dmClass"></select></label><label class="field"><span>Slutlig final</span><select id="dmFinal"><option value="">Ingen final</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></label><label class="field"><span>Placering i finalen</span><input id="dmRank" type="number" min="1" max="99"></label><label class="field"><span>Tävlingspoäng (tomt = okänt)</span><input id="dmPoints" type="number" min="0" step=".01"></label><label class="field"><span>Källa / anteckning</span><input id="dmSource" required placeholder="Resultatlista, länk eller egen körjournal"></label></div><label class="power-check"><input id="dmConfirmed" type="checkbox" required><span>Detta är en genomförd klassstart och jag har kontrollerat slutresultatet.</span></label><button type="submit">Lägg till klassstart</button><p id="dmStatus" role="status"></p></form></details><details><summary>Importera sparad förarprofil</summary><input id="driverImport" type="file" accept=".json,application/json"><p class="rs-help">Profilens namn, anteckningar och tävlingshistorik återställs. Bilgaragets vanliga backup innehåller inte denna profil.</p></details></article>
+</section>
+
+</main></div><script>
+
+const KEY = 'rokkiralliGarageV4';
+const OLD_KEYS = ['rokkiralliGarageV3','rokkiralliGarageV2'];
+const $ = id => document.getElementById(id);
+const LEGACY_PHOTO_FINGERPRINTS=new Set(["127947:e5beeee", "69515:c08a9531", "90719:153c7740", "101931:69509a7", "167287:6c13bd25", "108455:f42b50b5", "63059:638841d9", "51879:824e9fec"]);
+const DEFAULT_STATE=emptyState();
+let folderFilter='all';
+let state=loadState();
+
+function clone(v){return JSON.parse(JSON.stringify(v));}
+function uid(){return Math.random().toString(36).slice(2,10);}
+function num(v){const n=Number(v);return Number.isFinite(n)?n:0;}
+function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));}
+function money(v){return new Intl.NumberFormat(window.GarageI18n?.locale||'sv-FI',{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(num(v));}
+function ratio(w,h){return num(h)>0&&num(w)>0?num(w)/num(h):0;}
+function grade(v){if(!v)return['Ingen data','mid'];if(v<5)return['Bra','good'];if(v<=7)return['Okej','mid'];return['Tung','bad'];}
+function folderLabel(v){return v==='previous'?'Tidigare bilar':v==='idea'?'Bilbygge idéer':'Nuvarande bilar';}
+function photoFingerprint(s){let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return s.length+':'+(h>>>0).toString(16);}
+function resolvePhoto(ref){if(typeof ref!=='string'||ref.startsWith('builtin:'))return '';if(!(/^(https?:\/\/|blob:)/.test(ref)||/^data:image\/(png|jpeg|webp|gif);base64,/.test(ref)))return '';return ref.startsWith('data:')&&LEGACY_PHOTO_FINGERPRINTS.has(photoFingerprint(ref))?'':ref;}
+function carCover(x){return [x.cover,x.after,x.before].map(resolvePhoto).find(Boolean)||'';}
+function imageMarkup(src,alt=''){return src?`<img src="${esc(src)}" alt="${esc(alt)}" translate="no">`:'<div class="car-photo-empty"><span>Ingen bild ännu</span></div>';}
+function projectCost(x){return (x.costs||[]).reduce((a,c)=>a+num(c.amount),0);}
+function p(){return state.projects.find(x=>x.id===state.active)||state.projects[0];}
+
+function emptyState(){return {version:8,gallery:[],active:'my-car',compareA:'my-car',compareB:'my-car',projects:[{id:'my-car',name:window.GarageI18n?.t('Min första bil')||'Min första bil',model:'',raceNumber:'',drivers:'',folder:'current',className:'Vetari',weight:0,hp:0,torque:0,notes:'',tasks:[],costs:[]}],setups:[],parts:[]};}
+function normalizeState(raw){
+ if(!raw||typeof raw!=='object'||Array.isArray(raw))return clone(DEFAULT_STATE);
+ const safeId=x=>typeof x==='string'&&/^[a-zA-Z0-9_-]{1,80}$/.test(x)?x:uid(),map=new Map();
+ raw.projects=(Array.isArray(raw.projects)?raw.projects:[]).filter(x=>x&&typeof x==='object'&&!Array.isArray(x));
+ if(raw.projects.length>1000)throw Error('För många bilprojekt.');
+ for(const x of raw.projects){const old=x.id;x.id=safeId(old);if(map.has(old))x.id=uid();else map.set(old,x.id);
+  x.tasks=(Array.isArray(x.tasks)?x.tasks:[]).filter(t=>t&&typeof t==='object').map(t=>({...t,id:safeId(t.id),text:String(t.text||''),done:!!t.done}));
+  x.costs=(Array.isArray(x.costs)?x.costs:[]).filter(c=>c&&typeof c==='object').map(c=>({...c,id:safeId(c.id),label:String(c.label||''),amount:num(c.amount),purchased:!!c.purchased}));
+  for(const k of ['cover','before','after'])x[k]=resolvePhoto(x[k]);
+  for(const k of ['name','model','drivers','raceNumber','notes'])x[k]=String(x[k]||'');
+  if(!['previous','idea','current'].includes(x.folder))x.folder='current';
+ }
+ if(!raw.projects.length)raw.projects=emptyState().projects;
+ raw.setups=(Array.isArray(raw.setups)?raw.setups:[]).filter(x=>x&&typeof x==='object').map(x=>({...x,id:safeId(x.id),projectId:map.get(x.projectId)||x.projectId}));
+ raw.parts=(Array.isArray(raw.parts)?raw.parts:[]).filter(x=>x&&typeof x==='object').map(x=>({...x,id:safeId(x.id)}));
+ for(const key of ['active','compareA','compareB'])raw[key]=map.get(raw[key])||raw[key];
+ if(!raw.projects.some(x=>x.id===raw.active))raw.active=raw.projects[0].id;
+ if(!raw.projects.some(x=>x.id===raw.compareA))raw.compareA=raw.projects[0].id;
+ if(!raw.projects.some(x=>x.id===raw.compareB))raw.compareB=raw.projects[Math.min(1,raw.projects.length-1)].id;
+ raw.gallery=(Array.isArray(raw.gallery)?raw.gallery:[]).map(x=>typeof x==='string'?{id:uid(),src:x}:x).filter(x=>x&&resolvePhoto(x.src)).map(x=>({id:safeId(x.id),src:resolvePhoto(x.src)}));
+ raw.version=8;return raw;
+}
+function loadState(){
+  try{
+    let saved=GarageStore.getItem(KEY);
+    if(!saved){for(const k of OLD_KEYS){saved=GarageStore.getItem(k);if(saved)break;}}
+    return normalizeState(saved?JSON.parse(saved):clone(DEFAULT_STATE));
+  }catch(e){console.warn(e);return clone(DEFAULT_STATE);}
+}
+function save(show=false){
+  try{
+    GarageStore.setItem(KEY,JSON.stringify(state));
+    if(show){if(window.GarageAccount?.active)GarageAccount.sync().then(ok=>GarageAccount.toast(ok?'Kontot är synkroniserat.':'Ändringarna väntar på synkronisering. Öppna Konto för status.'));else if(window.GarageAccount)GarageAccount.toast('Sparat på denna enhet.');}
+    return true;
+  }catch(e){console.error(e);if(show)alert('Kunde inte spara permanent i webbläsaren. Sidan fungerar fortfarande, men exportera en backup innan du stänger den.');return false;}
+}
+function showPage(id){
+  document.body.dataset.page=id;
+  window.dispatchEvent(new CustomEvent('garage:navigate',{detail:id}));
+  document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===id));
+  document.querySelectorAll('.nav button, .mobile-nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===id));
+  if(id==='dashboard')dash();
+  else if(id==='projects')projects();
+  else if(id==='compare')renderCompare();
+  else if(id==='setups')setups();
+  else if(id==='parts')renderParts();
+  else if(id==='calcs')calcs();
+  try{window.scrollTo({top:0,behavior:'smooth'});}catch(e){window.scrollTo(0,0);}
+}
+
+function dash(){if(window.GarageHUD)window.GarageHUD.renderHome();}
+
+function filteredProjects(){return folderFilter==='all'?state.projects:state.projects.filter(x=>x.folder===folderFilter);}
+function setFolderFilter(v){
+  folderFilter=v;
+  const list=filteredProjects();
+  if(list.length&&!list.some(x=>x.id===state.active)){state.active=list[0].id;save();}
+  projects();
+}
+function renderFolderTabs(){
+  const defs=[['all','Alla bilar'],['previous','Tidigare bilar'],['current','Nuvarande bilar'],['idea','Bilbygge idéer']];
+  $('folderTabs').innerHTML=defs.map(([id,label])=>{
+    const count=id==='all'?state.projects.length:state.projects.filter(x=>x.folder===id).length;
+    return `<button class="${folderFilter===id?'active':''}" onclick="setFolderFilter('${id}')">${label}<span>${count}</span></button>`;
+  }).join('');
+}
+function renderCarCards(){
+  const list=filteredProjects();
+  $('carCards').innerHTML=list.length?list.map(x=>{
+    const r=ratio(x.weight,x.hp);
+    return `<button class="car-card ${x.id===state.active?'active':''}" onclick="selectProject('${x.id}')">
+      ${imageMarkup(carCover(x),x.name)}<div class="number">${esc(x.raceNumber||'--')}</div>
+      <div class="card-body"><h3><span translate="no">${esc(x.name)}</span></h3><p><span translate="no">${esc(x.model)}</span></p><p class="driver-note">👤 ${x.drivers?'<span translate="no">'+esc(x.drivers)+'</span>':'Chaufför ej angiven'}</p>
+      <div class="mini-stats"><span>${num(x.hp)||'–'} hk</span><span>${num(x.weight)||'–'} kg</span><span>${r?r.toFixed(2):'–'} kg/hk</span></div>
+      <span class="folder-chip">${folderLabel(x.folder)}</span></div></button>`;
+  }).join(''):`<div class="panel" style="grid-column:1/-1"><b>Inga bilar i den här mappen ännu.</b></div>`;
+}
+function addProject(){
+  const id=uid(),folder=folderFilter==='all'?'current':folderFilter;
+  state.projects.push({id,name:GarageI18n.t('Nytt projekt'),model:'',raceNumber:'',drivers:'',folder,className:'Vetari',weight:0,hp:0,torque:0,notes:'',tasks:[],costs:[]});
+  state.active=id;folderFilter=folder;save();projects();
+}
+function selectProject(id){state.active=id;save();projects();window.dispatchEvent(new Event('garage:car'));}
+function deleteProject(){
+  if(state.projects.length<=1){alert('Du måste ha minst en bil kvar.');return;}
+  const x=p();if(!x)return;
+  if(!confirm(`Ta bort ${x.name}? Setup-loggar för bilen tas också bort.`))return;
+  state.projects=state.projects.filter(v=>v.id!==x.id);
+  state.setups=state.setups.filter(v=>v.projectId!==x.id);
+  state.active=state.projects[0].id;
+  if(state.compareA===x.id)state.compareA=state.projects[0].id;
+  if(state.compareB===x.id)state.compareB=state.projects[Math.min(1,state.projects.length-1)].id;
+  save();projects();
+}
+function projects(){
+  const x=p();if(!x)return;
+  renderFolderTabs();renderCarCards();
+  const fields=[
+    ['pName','name',false],['pModel','model',false],['pNumber','raceNumber',false],['pDrivers','drivers',false],
+    ['pFolder','folder',false],['pClass','className',false],['pWeight','weight',true],['pHp','hp',true],['pTorque','torque',true],['pNotes','notes',false]
+  ];
+  fields.forEach(([id,key,isNumber])=>{
+    const el=$(id);if(!el)return;el.value=x[key]??'';
+    el.oninput=()=>{x[key]=isNumber?num(el.value):el.value;save();if(key==='weight'||key==='hp')renderRatio();if(['name','model','raceNumber','drivers','folder','weight','hp'].includes(key)){renderFolderTabs();renderCarCards();}};
+    el.onchange=el.oninput;
+  });
+  for(const key of ['before','after']){const src=resolvePhoto(x[key]);$(key).hidden=!src;if(src)$(key).src=src;else $(key).removeAttribute('src');}
+  renderRatio();renderTodos();renderCosts();
+}
+function renderRatio(){const x=p(),r=ratio(x.weight,x.hp),g=grade(r),box=$('ratioBox');box.className='ratio '+g[1];box.innerHTML=`<span>Vikt / effekt</span><b>${r?r.toFixed(2):'–'} kg/hk</b><em>${g[0]}${r&&r<5?' · under 5,0 kg/hk':''}</em>`;}
+function addTask(){p().tasks.push({id:uid(),text:GarageI18n.t('Ny uppgift'),done:false});save();renderTodos();}
+function renderTodos(){$('todos').innerHTML=p().tasks.map(t=>`<div class="todo"><button onclick="toggleTask('${t.id}')">${t.done?'✅':'○'}</button><input class="${t.done?'done':''}" value="${esc(t.text)}" oninput="editTask('${t.id}',this.value)"><button onclick="delTask('${t.id}')">🗑</button></div>`).join('');}
+function toggleTask(id){const t=p().tasks.find(x=>x.id===id);if(t){t.done=!t.done;save();renderTodos();}}
+function editTask(id,v){const t=p().tasks.find(x=>x.id===id);if(t){t.text=v;save();}}
+function delTask(id){p().tasks=p().tasks.filter(x=>x.id!==id);save();renderTodos();}
+function addCost(){p().costs.push({id:uid(),label:GarageI18n.t('Nytt inköp'),amount:0,purchased:false});save();renderCosts();}
+function renderCosts(){$('costs').innerHTML=p().costs.map(c=>`<div class="cost ${c.purchased?'purchased':''}"><button class="buy-toggle" aria-label="${c.purchased?'Markera som ej köpt':'Markera som köpt'}" aria-pressed="${!!c.purchased}" onclick="toggleCost('${c.id}')">${c.purchased?'✓':'○'}</button><input aria-label="Inköp" value="${esc(c.label)}" oninput="editCost('${c.id}','label',this.value)"><input type="number" value="${num(c.amount)}" oninput="editCost('${c.id}','amount',this.value)"><button onclick="delCost('${c.id}')">🗑</button></div>`).join('');$('totalCost').textContent=money(projectCost(p()));}
+function toggleCost(id){const c=p().costs.find(x=>x.id===id);if(c){c.purchased=!c.purchased;save();renderCosts();}}
+function editCost(id,k,v){const c=p().costs.find(x=>x.id===id);if(!c)return;c[k]=k==='amount'?num(v):v;save();$('totalCost').textContent=money(projectCost(p()));}
+function delCost(id){p().costs=p().costs.filter(x=>x.id!==id);save();renderCosts();}
+function resizePhoto(file,callback){
+  const reader=new FileReader();reader.onerror=()=>alert('Bilden kunde inte läsas.');reader.onload=()=>{const img=new Image();img.onerror=()=>alert('Bildformatet kunde inte öppnas. Prova JPEG eller PNG.');img.onload=()=>{const max=900,scale=Math.min(1,max/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.max(1,Math.round(img.width*scale));c.height=Math.max(1,Math.round(img.height*scale));c.getContext('2d').drawImage(img,0,0,c.width,c.height);callback(c.toDataURL('image/jpeg',.72));};img.src=reader.result;};reader.readAsDataURL(file);
+}
+function photo(file,k){if(!/^image\/(jpeg|png|webp|gif|heic|heif)$/.test(file.type)||file.size>20*1024*1024){alert('Välj en bild på högst 20 MB.');return;}const car=p(),owner=GarageStore.owner?.id;resizePhoto(file,data=>{if(GarageStore.owner?.id!==owner)return;car[k]=data;car.cover=data;if(save())projects();window.dispatchEvent(new Event('garage:car'));});}
+
+function setups(){
+  $('setupProject').innerHTML=state.projects.map(x=>`<option value="${x.id}" ${x.id===state.active?'selected':''}>${esc(x.raceNumber?x.raceNumber+' · '+x.name:x.name)}</option>`).join('');
+  $('setupProject').onchange=()=>{state.active=$('setupProject').value;save();setups();};
+  const logs=state.setups.filter(x=>x.projectId===state.active).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  const best=[...logs].filter(x=>num(x.time)>0).sort((a,b)=>num(a.time)-num(b.time))[0];
+  $('bestSetup').innerHTML=best?`<div class="best"><div class="icon">🏆</div><div><small>SNABBASTE LOGGADE SETUP</small><b><span translate="no">${esc(best.track)}</span> · ${num(best.time).toFixed(2)} s</b><span>${num(best.fp).toFixed(2)}/${num(best.rp).toFixed(2)} bar · dämpning ${num(best.damp)} · ${esc(best.weather)}</span></div></div>`:'';
+  $('history').innerHTML=logs.map(x=>`<article class="setup ${best&&best.id===x.id?'winner':''}"><div class="setup-top"><div><small>${esc(x.date)}</small><h3><span translate="no">${esc(x.track)}</span></h3></div><strong>${num(x.time)?num(x.time).toFixed(2)+' s':'–'}</strong></div><p>${esc(x.weather)} · ${num(x.temp)}°C · ${num(x.fp).toFixed(2)}/${num(x.rp).toFixed(2)} bar · <span translate="no">${esc(x.tire)}</span></p><p><span translate="no">${esc(x.notes)}</span></p><button class="del" onclick="delSetup('${x.id}')">🗑 Ta bort</button></article>`).join('');
+}
+function addSetup(){
+  const v=id=>$(id).value;if(!v('sTrack').trim()){alert('Skriv in en bana.');return;}
+  state.setups.push({id:uid(),projectId:state.active,track:v('sTrack').trim(),date:v('sDate'),weather:v('sWeather'),temp:num(v('sTemp')),tire:v('sTire'),fp:num(v('sFp')),rp:num(v('sRp')),camber:num(v('sCamber')),toe:num(v('sToe')),ride:num(v('sRide')),damp:num(v('sDamp')),time:num(v('sTime')),notes:v('sNotes')});
+  save();$('sNotes').value='';$('sTime').value='0';setups();
+}
+function delSetup(id){state.setups=state.setups.filter(x=>x.id!==id);save();setups();}
+
+function addPart(){state.parts.push({id:uid(),vehicle:'',reg:'',category:'',brand:'',partNo:'',spec:'',price:0});save();renderParts();}
+function renderParts(){const q=$('search').value.toLowerCase().trim(),rows=state.parts.filter(x=>Object.values(x).join(' ').toLowerCase().includes(q));const fields=[['vehicle','Bil'],['reg','Reg.nr'],['category','Kategori'],['brand','Märke'],['partNo','Artikelnummer'],['spec','Specifikation'],['price','Pris €']];$('partRows').innerHTML=rows.map(x=>`<div class="partrow">${fields.map(([k,label])=>`<label><span>${label}</span><input aria-label="${label}" ${k==='price'?'type="number" min="0" step="0.01"':''} value="${esc(x[k]??'')}" oninput="editPart('${x.id}','${k}',this.value)"></label>`).join('')}<button class="del" aria-label="Ta bort reservdel" onclick="delPart('${x.id}')">×</button></div>`).join('');}
+
+function editPart(id,k,v){const x=state.parts.find(x=>x.id===id);if(!x)return;x[k]=k==='price'?num(v):v;save();}
+function delPart(id){state.parts=state.parts.filter(x=>x.id!==id);save();renderParts();}
+
+function compareOptions(){
+  return state.projects.map(x=>`<option value="${x.id}">${esc(x.raceNumber?x.raceNumber+' · '+x.name:x.name)}</option>`).join('');
+}
+function comparisonClass(a,b,mode){
+  if(a===null||b===null||a===undefined||b===undefined||!Number.isFinite(a)||!Number.isFinite(b)||a===b)return['cmp-neutral','cmp-neutral'];
+  const aBetter=mode==='low'?a<b:a>b;
+  return aBetter?['cmp-good','cmp-bad']:['cmp-bad','cmp-good'];
+}
+function renderCompare(){
+  if(!state.projects.length)return;
+  const aSel=$('compareA'),bSel=$('compareB');
+  aSel.innerHTML=compareOptions();bSel.innerHTML=compareOptions();
+  if(!state.projects.some(x=>x.id===state.compareA))state.compareA=state.projects[0].id;
+  if(!state.projects.some(x=>x.id===state.compareB))state.compareB=state.projects[Math.min(1,state.projects.length-1)].id;
+  aSel.value=state.compareA;bSel.value=state.compareB;
+  aSel.onchange=()=>{state.compareA=aSel.value;save();renderCompare();};
+  bSel.onchange=()=>{state.compareB=bSel.value;save();renderCompare();};
+  const a=state.projects.find(x=>x.id===state.compareA),b=state.projects.find(x=>x.id===state.compareB);if(!a||!b)return;
+  const val=(x,key)=>num(x[key])>0?num(x[key]):null;
+  const calcRatio=x=>ratio(x.weight,x.hp)||null;
+  const hpTon=x=>num(x.weight)>0&&num(x.hp)>0?num(x.hp)/(num(x.weight)/1000):null;
+  const cost=x=>projectCost(x)>0?projectCost(x):null;
+  const metrics=[
+    ['Vikt',val(a,'weight'),val(b,'weight'),'low',v=>v===null?'Saknas':v.toFixed(0)+' kg'],
+    ['Effekt',val(a,'hp'),val(b,'hp'),'high',v=>v===null?'Saknas':v.toFixed(0)+' hk'],
+    ['Vridmoment',val(a,'torque'),val(b,'torque'),'high',v=>v===null?'Saknas':v.toFixed(0)+' Nm'],
+    ['Vikt / effekt',calcRatio(a),calcRatio(b),'low',v=>v===null?'Saknas':v.toFixed(2)+' kg/hk'],
+    ['Effekt per ton',hpTon(a),hpTon(b),'high',v=>v===null?'Saknas':v.toFixed(1)+' hk/t'],
+    ['Projektkostnad',cost(a),cost(b),'low',v=>v===null?'Saknas':money(v)]
+  ];
+  const rows=metrics.map(m=>{const c=comparisonClass(m[1],m[2],m[3]);return `<div class="compare-row"><div class="metric-name">${m[0]}</div><div class="value ${c[0]}">${m[4](m[1])}</div><div class="value ${c[1]}">${m[4](m[2])}</div></div>`;}).join('');
+  $('compareView').innerHTML=`<div class="compare-cars">
+    <article class="compare-car">${imageMarkup(carCover(a),a.name)}<div><div class="kicker" style="color:var(--od)">${esc(a.raceNumber||'BIL 1')}</div><h2><span translate="no">${esc(a.name)}</span></h2><p><span translate="no">${esc(a.model)}</span></p><p>👤 ${a.drivers?'<span translate="no">'+esc(a.drivers)+'</span>':'Chaufför ej angiven'}</p><span class="folder-chip">${folderLabel(a.folder)}</span></div></article>
+    <article class="compare-car">${imageMarkup(carCover(b),b.name)}<div><div class="kicker" style="color:var(--od)">${esc(b.raceNumber||'BIL 2')}</div><h2><span translate="no">${esc(b.name)}</span></h2><p><span translate="no">${esc(b.model)}</span></p><p>👤 ${b.drivers?'<span translate="no">'+esc(b.drivers)+'</span>':'Chaufför ej angiven'}</p><span class="folder-chip">${folderLabel(b.folder)}</span></div></article>
+  </div><div class="compare-table"><div class="compare-row"><div class="metric-name">Statistik</div><div class="value"><span translate="no">${esc(a.raceNumber||a.name)}</span></div><div class="value"><span translate="no">${esc(b.raceNumber||b.name)}</span></div></div>${rows}</div>`;
+}
+
+function calcs(){
+  const n=id=>num($(id).value),w=n('cW'),hp=n('cHp'),cut=n('cCut'),cost=n('cCost'),bar=n('cBar'),width=n('cWidth'),prof=n('cProfile'),rim=n('cRim');
+  const r=ratio(w,hp),g=grade(r),nw=Math.max(0,w-cut),dia=rim*25.4+2*width*prof/100,circ=Math.PI*dia/1000;
+  $('bigRatio').innerHTML=`${r?r.toFixed(2):'–'} <span>kg/hk</span>`;$('bigGrade').textContent=g[0];$('bigGrade').className=g[1];
+  $('cRatio').textContent=r?r.toFixed(2):'–';$('cTon').textContent=w?(hp/(w/1000)).toFixed(1):'–';$('cNW').textContent=nw+' kg';$('cNR').textContent=hp&&nw?ratio(nw,hp).toFixed(2):'–';$('cEPH').textContent=hp?(cost/hp).toFixed(2)+' €':'–';$('cPsi').textContent=(bar*14.5038).toFixed(1);$('cKpa').textContent=(bar*100).toFixed(0);$('cDia').textContent=dia.toFixed(0)+' mm';$('cCirc').textContent=circ.toFixed(3)+' m';
+}
+function exportData(){const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='rokkiralli-garage-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500);}
+function importData(file){if(!file)return;const r=new FileReader();r.onload=()=>{try{state=normalizeState(JSON.parse(r.result));save();renderAll();alert('Backup importerad.');}catch(e){alert('Kunde inte läsa backupfilen.');}};r.readAsText(file);}
+function renderAll(){dash();projects();setups();renderParts();renderCompare();calcs();}
+$('beforeFile').addEventListener('change',e=>e.target.files[0]&&photo(e.target.files[0],'before'));
+$('afterFile').addEventListener('change',e=>e.target.files[0]&&photo(e.target.files[0],'after'));
+$('importFile').addEventListener('change',e=>importData(e.target.files[0]));
+if(!$('sDate').value)$('sDate').value=new Date().toISOString().slice(0,10);
+window.GarageBridge={empty:emptyState,reload:()=>{state=loadState();folderFilter='all';renderAll();},projects:()=>state.projects,active:()=>p(),cover:carCover,photo:resolvePhoto,photos:()=>state.gallery.map(x=>x.src),addPhoto:src=>{state.gallery.push({id:uid(),src});save();window.dispatchEvent(new Event('garage:car'));},removePhoto:src=>{state.gallery=state.gallery.filter(x=>x.src!==src);for(const c of state.projects)for(const k of ['cover','before','after'])if(c[k]===src)c[k]='';save();projects();window.dispatchEvent(new Event('garage:car'));},select:selectProject};
+save();renderAll();
+
+</script>
+<script>
+(function(){
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('./sw.js').catch(function(err){
+        console.warn('Service worker kunde inte registreras:', err);
+      });
+    });
+  }
+})();
+</script>
+<script src="./power.js"></script>
+<script src="./results-core.js"></script>
+<script src="./results.js"></script>
+<dialog id="navDrawer" class="hud-dialog"><div class="dialog-top"><span class="menu-logo logo-mark"><img src="./assets/rokkiralli-logo.png" alt="Rokkiralli Ry" width="597" height="221"></span><button data-close aria-label="Stäng menyn">×</button></div><h2>Vart vill du?</h2><button type="button" id="preferencesMenu">Språk & utseende</button><nav class="nav" aria-label="Alla sidor"><button data-page="dashboard" class="active" onclick="showPage('dashboard')">Översikt</button><button data-page="projects" onclick="showPage('projects')">Bilprojekt</button><button data-page="compare" onclick="showPage('compare')">Jämför</button><button data-page="setups" onclick="showPage('setups')">Setup</button><button data-page="parts" onclick="showPage('parts')">Reservdelar</button><button data-page="calcs" onclick="showPage('calcs')">Kalkylatorer</button><button data-page="power" onclick="showPage('power')">Effektmätning</button><button data-page="results" onclick="showPage('results')">Tulostaulu</button><button data-page="drivers" onclick="showPage('drivers')">Förarhistorik</button><button id="accountMenu" type="button">Mitt konto</button></nav></dialog>
+<dialog id="powerInfo" class="hud-dialog"><div class="dialog-top"><h2>Så mäter du effekten</h2><button data-close aria-label="Stäng information">×</button></div><ol class="info-steps"><li><b>Förbered.</b> Ange totalvikt, växel, utväxling och underlag. Fäst telefonen så att kameran ser varvtalsmätaren.</li><li><b>Mät.</b> Aktivera kamera och GPS. Vänta på bra signal, starta och accelerera i samma växel på avstängt område. Stoppa när körningen är klar.</li><li><b>Granska.</b> Dra i grafen. Videon visar samma ögonblick och korten visar effekt, fart och varvtal. Justera videooffset om tidpunkterna skiljer sig.</li><li><b>Spara.</b> Spara mätning och video. Exportera mätpaketet för en egen backup.</li></ol><p>Effekten uppskattas från acceleration, vikt och körmotstånd. Telefon-GPS, vind, lutning och hjulspinn påverkar resultatet. Detta är inte en bromsbänksmätning.</p><p><b>Varvtal:</b> läs videon manuellt, kalibrera en analog mätare (beta) eller beräkna från utväxlingen. Digitala mätare har ingen automatisk avläsning.</p><div id="powerTechnical"><details><summary>Så beräknas effekten</summary><div class="power-help"><p>GPS-fart anges i m/s. Acceleration räknas med linjär regression i ett tidsfönster. P = [m·(1 + rotationstillägg)·a + m·g·Crr·cos(θ) + m·g·sin(θ) + ½·ρ·CdA·v_luft·|v_luft|]·v. θ = atan(lutning/100). 1 hk = 735,49875 W.</p><p>Motoreffekt = hjuleffekt / verkningsgrad. Motorvridmoment = motoreffekt(W)·60 / (2π·rpm). Varvtal från utväxling = v·60·växel·slutväxel / rullomkrets. Sträckan integreras från GPS-farten; positionsbaserad fart används bara som tydligt markerad reserv.</p><p>Minst tre godkända GPS-punkter behövs i ett komplett fönster. Luckor över 2,5 s, stora positionsfel, inbromsning och intervallets kanter ger ingen effektpunkt. Positionens noggrannhet är inte ett mått på fartens noggrannhet. Telefon-GPS ger ingen exakt bromsbänksmätning. Kamerans högre bildfrekvens ökar inte GPS-upplösningen.</p><p>Digitala mätare läses manuellt i denna version. Analog avläsning är beta och kan förväxla reflexer eller skalstreck med nålen. Avläsning från utväxling förutsätter samma växel, inget hjulspinn och ingen kopplingsslirning.</p><p>Tekniska referenser: <a href="https://www.w3.org/TR/geolocation/" target="_blank" rel="noopener">W3C Geolocation</a> · <a href="https://webkit.org/blog/11353/mediarecorder-api/" target="_blank" rel="noopener">WebKit kamerainspelning</a> · <a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/" target="_blank" rel="noopener">NASA luftmotstånd</a>.</p></div></details></div></dialog>
+<dialog id="driverInfo" class="hud-dialog"><div class="dialog-top"><h2>Vad statistiken omfattar</h2><button data-close aria-label="Stäng information">×</button></div><p>Sökningen går igenom alla tävlingar i de publicerade årsarkiven. Borttagna blad, PDF-listor och okända tabellformat kan saknas. Täckningen visas efter sökningen; den garanterar inte en komplett historik genom alla tider.</p><p>Föraren matchas mot hela namnet eller tävlingsnamnet i förarlistan, oavsett ordning på för- och efternamn. Nummer och klass kopplas inom samma dagsblad. Lägg till kända namnvarianter och kontrollera personer med samma namn i originalet.</p><p><b>En klassstart</b> är en förare i en klass och ett dagsblad. Flera klasser samma helg räknas separat. Enbart en startlista räknas inte som genomförd körning.</p><p><b>Finalprocent</b> beräknas för klassstarter där föraren har en resultatrad, hela dagsbladet kunde läsas och klassens A-final har publicerade resultat. Högsta nådda final räknas en gång. Vinnarprocent är A-finalens första resultatrad utan kod, delat med klassstarter med bedömbart vinstutfall. Okända utfall och kodade A-finalresultat undantas.</p><p><b>Poäng</b> är summan av de tävlingspoäng du registrerat per klassstart. Saknade värden visas som okända. Års-/pistepörssi-totaler adderas inte till tävlingspoängen. Manuella kompletteringar märks och ingår endast efter din bekräftelse.</p><p>Kördata avser registrerad varvtid, körtid och sträcka. Sammanställningen sparas i ditt konto. Du kan även exportera profilen för backup.</p></dialog>
+
+<dialog id="accountDialog" class="hud-dialog account-dialog" aria-labelledby="accountTitle">
+ <div class="dialog-top"><div><div class="kicker">DITT EGET GARAGE</div><img class="account-welcome-logo" src="./assets/rokkiralli-logo.png" alt="Rokkiralli Ry"><h2 id="accountTitle">Ditt privata garage</h2></div><button id="accountClose" type="button" aria-label="Stäng kontomenyn">×</button></div>
+ <label class="field language-field"><span translate="no">Språk / Kieli / Language</span><select id="loginLanguage" data-language translate="no"><option value="fi">Suomi</option><option value="sv">Svenska</option><option value="en">English</option></select></label>
+ <p id="accountStatus" role="status" aria-live="polite">Kontrollerar inloggning…</p>
+ <div id="accountGuest">
+  <div class="account-tabs" role="group" aria-label="Kontoalternativ"><button type="button" data-auth-mode="login" class="active">Logga in</button><button type="button" data-auth-mode="register">Skapa konto</button></div>
+  <form id="accountForm">
+   <label class="field"><span>Användarnamn</span><input id="accountUsername" autocomplete="username" autocapitalize="none" spellcheck="false" minlength="3" maxlength="32" required placeholder="t.ex. arvid265"></label>
+   <label id="recoveryField" class="field" hidden><span>Återställningskod</span><input id="accountRecovery" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="Din sparade kod"></label>
+   <label class="field"><span id="passwordLabel">Lösenord</span><div class="password-row"><input id="accountPassword" type="password" autocomplete="current-password" maxlength="128" required><button id="passwordReveal" type="button" aria-pressed="false">Visa</button></div></label>
+   <label id="confirmField" class="field" hidden><span>Upprepa lösenord</span><input id="accountConfirm" type="password" autocomplete="new-password" maxlength="128"></label>
+   <p id="accountHint" class="account-small">Dina uppgifter följer med när du loggar in. Ingen e-post behövs.</p>
+   <button id="accountSubmit" class="primary" type="submit">Logga in</button>
+  </form>
+  <button id="accountForgot" class="text-button" type="button">Glömt lösenordet?</button>
+  <button id="accountContinue" type="button" hidden>Till mitt garage</button>
+ </div>
+ <div id="accountMember" hidden><button type="button" id="accountPreferences">Språk & utseende</button>
+  <div class="account-identity"><span class="account-avatar">◎</span><div><strong id="accountName" translate="no"></strong><small id="accountSyncStatus">Hämtar dina uppgifter…</small></div></div>
+  <div id="recoveryNotice" class="account-notice" hidden><b>Spara din återställningskod</b><p>Det här är enda sättet att återställa lösenordet utan e-post. Förvara koden på en säker plats. Den visas bara nu.</p><output id="recoveryCode" translate="no"></output><button id="recoveryDownload" type="button">Spara koden som fil</button><label class="account-check"><input id="recoverySaved" type="checkbox"> Jag har sparat min kod.</label></div>
+  <div id="accountConflict" class="account-notice" hidden><b>Två olika versioner</b><p>En annan enhet har sparat ändringar. Exportera först en kopia av denna enhets uppgifter och välj sedan vilken version som ska användas.</p><button id="conflictBackup" type="button">1. Exportera denna version</button><div class="tools"><button id="conflictRemote" type="button" disabled>2. Hämta kontots version</button><button id="conflictLocal" type="button" disabled>2. Spara denna version på kontot</button></div></div>
+  <div class="account-tools"><button id="accountSync" class="primary" type="button">Synkronisera nu</button><button id="accountExport" type="button">Exportera allt</button><label class="account-file">Importera kontobackup<input id="accountImport" type="file" accept=".json"></label></div>
+  <details><summary>Ta med uppgifter från denna enhet</summary><p>Om du använde appen utan konto kan du kopiera det lokala garaget, förarprofilerna och mätningarna till kontot.</p><button id="accountMigrate" type="button">Kopiera mitt lokala garage</button></details>
+  <details><summary>Byt lösenord</summary><form id="passwordForm"><label class="field"><span>Nuvarande lösenord</span><input id="currentPassword" type="password" autocomplete="current-password" required maxlength="128"></label><label class="field"><span>Nytt lösenord, minst 12 tecken</span><input id="newPassword" type="password" autocomplete="new-password" required minlength="12" maxlength="128"></label><label class="field"><span>Upprepa nytt lösenord</span><input id="newPasswordConfirm" type="password" autocomplete="new-password" required minlength="12" maxlength="128"></label><button type="submit">Spara nytt lösenord</button></form></details>
+  <p class="account-small">Bilar, bilder, listor, setup, förarprofiler, inställningar och sparade mätningar med video synkroniseras. En pågående mätning behöver först sparas. Offentliga tävlingsresultat hämtas separat.</p>
+  <button id="accountLogout" type="button">Logga ut</button>
+ </div>
+</dialog>
+<div id="accountLock" hidden><div><img src="./assets/rokkiralli-logo.png" alt="Rokkiralli Ry"><p id="accountLockText">Kontrollerar kontot…</p><button id="accountUnlock" type="button">Öppna inloggning</button></div></div>
+<div id="appToast" role="status" aria-live="polite"></div>
+
+<script src="./driver-core.js"></script><script src="./race-data.js"></script><script src="./hud.js"></script><script src="./drivers.js"></script>
+<script src="./gallery.js"></script><script src="./account-sync.js"></script><script src="./accounts.js"></script></body></html>
